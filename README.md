@@ -20,7 +20,7 @@ Run `bun run test:pi` for offline manifest, catalog, lifecycle and streaming che
 
 ## Features
 
-- **21+ AI Models** including DeepSeek V4 Flash/Pro, GLM 5/5.1, Kimi K2.5/K2.6, Qwen3.6/3.7, MiniMax M2.7, Gemma 4, GPT-OSS, and Llama
+- **22+ AI Models** including DeepSeek V4 Flash/Pro, GLM 5/5.1, Kimi K2.5/K2.6, Qwen3.6/3.7, MiniMax M2.7, Gemma 4, GPT-OSS, and Llama
 - **DeepSeek Native Thinking** — Uses the `deepseek` thinking format for Charm Hyper requests, with native `reasoning_effort` on models that publish levels
 - **OpenAI-compatible API** via Charm Hyper's `/v1/chat/completions` endpoint
 - **OAuth Device Flow** — sign in with `/login` under the `hypercharm` provider (independent of the official provider's `hyper` registration)
@@ -38,6 +38,7 @@ Run `bun run test:pi` for offline manifest, catalog, lifecycle and streaming che
 | Gemma 4 26B A4B | Text | 256K | 26K | $0.10 | $0.33 |
 | GLM 5.3 | Text | 1.0M | 128K | $1.52 | $4.79 |
 | GLM 5.3 Flash | Text + Image | 1.0M | 131K | $0.16 | $0.54 |
+| GLM 5.4 | Text + Image | 1.0M | 128K | $1.70 | $5.00 |
 | gpt-oss-120b | Text | 131K | 13K | $0.18 | $0.68 |
 | Inkling | Text + Image | 1.0M | 66K | $1.09 | $4.41 |
 | Kimi K3 | Text + Image | 1.0M | 16K | $3.27 | $16.33 |
