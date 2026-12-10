@@ -411,9 +411,9 @@
       "image"
     ],
     "cost": {
-      "input": 1.52432,
-      "output": 4.79072,
-      "cacheRead": 0.283088,
+      "input": 1.7,
+      "output": 5,
+      "cacheRead": 0.16,
       "cacheWrite": 0
     },
     "contextWindow": 1000000,

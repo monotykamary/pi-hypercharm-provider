@@ -46,7 +46,7 @@ Run `bun run test:pi` for offline manifest, catalog, lifecycle and streaming che
 | MiniMax M3 | Text + Image | 512K | 512K | $0.33 | $1.31 |
 | Muse Spark Open | Text + Image | 1.0M | 1.0M | $1.40 | $4.65 |
 | Prism | Text + Image | 1.0M | 131K | $2.20 | $11.00 |
-| Prism Core | Text + Image | 1.0M | 131K | $1.52 | $4.79 |
+| Prism Core | Text + Image | 1.0M | 131K | $1.70 | $5.00 |
 | Prism Flash | Text + Image | 1.0M | 131K | $0.33 | $1.31 |
 | Qwen3.8-2.4T-A95B | Text | 1.0M | 128K | $2.00 | $6.00 |
 | Qwen3.8-27B | Text + Image | 1.0M | 128K | $0.50 | $3.00 |
