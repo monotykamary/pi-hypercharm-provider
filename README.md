@@ -20,7 +20,7 @@ Run `bun run test:pi` for offline manifest, catalog, lifecycle and streaming che
 
 ## Features
 
-- **22+ AI Models** including DeepSeek V4 Flash/Pro, GLM 5/5.1, Kimi K2.5/K2.6, Qwen3.6/3.7, MiniMax M2.7, Gemma 4, GPT-OSS, and Llama
+- **24+ AI Models** including DeepSeek V4 Flash/Pro, GLM 5/5.1, Kimi K2.5/K2.6, Qwen3.6/3.7, MiniMax M2.7, Gemma 4, GPT-OSS, and Llama
 - **DeepSeek Native Thinking** — Uses the `deepseek` thinking format for Charm Hyper requests, with native `reasoning_effort` on models that publish levels
 - **OpenAI-compatible API** via Charm Hyper's `/v1/chat/completions` endpoint
 - **OAuth Device Flow** — sign in with `/login` under the `hypercharm` provider (independent of the official provider's `hyper` registration)
@@ -35,14 +35,16 @@ Run `bun run test:pi` for offline manifest, catalog, lifecycle and streaming che
 | DeepSeek V4 Pro 0813 | Text | 1.0M | 262K | $1.44 | $4.31 |
 | DeepSeek V4.1 Flash 1017 | Text + Image | 1.0M | 262K | $0.33 | $1.31 |
 | DeepSeek V4.1 Flash 1017 (Economy) | Text + Image | 1.0M | 384K | $0.20 | $0.60 |
+| Ergo 1.0 | Text | 1.0M | 131K | $1.10 | $3.25 |
 | Gemma 4 26B A4B | Text | 256K | 26K | $0.10 | $0.33 |
 | GLM 5.3 | Text | 1.0M | 128K | $1.52 | $4.79 |
 | GLM 5.3 Flash | Text + Image | 1.0M | 131K | $0.16 | $0.54 |
+| GLM 5.3 Flash (Economy) | Text + Image | 1.0M | 131K | $0.07 | $0.21 |
 | GLM 5.4 | Text + Image | 1.0M | 128K | $1.70 | $5.00 |
 | gpt-oss-120b | Text | 131K | 13K | $0.18 | $0.68 |
-| Inkling | Text + Image | 1.0M | 66K | $1.09 | $4.41 |
 | Kimi K3 | Text + Image | 1.0M | 16K | $3.27 | $16.33 |
 | Kimi K3.1 Pro | Text + Image | 1.0M | 262K | $2.20 | $11.00 |
+| Kimi K3.1 Pro (Economy) | Text + Image | 1.0M | 131K | $1.50 | $7.50 |
 | MiniMax M3 | Text + Image | 512K | 512K | $0.33 | $1.31 |
 | Muse Spark Open | Text + Image | 1.0M | 1.0M | $1.40 | $4.65 |
 | Prism | Text + Image | 1.0M | 131K | $2.20 | $11.00 |
