@@ -480,8 +480,10 @@ test("shows the footer widget on model selection and clears it when the provider
 		);
 
 		const ui = captureUI(harness.runner);
-		const ours = harness.runtime.getModel("hypercharm", "deepseek-v4-flash-0731");
-		assert.ok(ours, "embedded catalog serves deepseek-v4-flash-0731");
+		const embeddedModelId = JSON.parse(readFileSync(embeddedModelsPath, "utf8"))[0]?.id;
+		assert.ok(embeddedModelId, "embedded models.json must contain at least one model");
+		const ours = harness.runtime.getModel("hypercharm", embeddedModelId);
+		assert.ok(ours, `embedded catalog serves ${embeddedModelId}`);
 		await harness.session.setModel(ours);
 		// No turn_end is ever emitted in this test: selection alone must install
 		// the widget, with the account side already filled in.
