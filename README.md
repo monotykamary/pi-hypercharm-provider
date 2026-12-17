@@ -36,7 +36,7 @@ Run `bun run test:pi` for offline manifest, catalog, lifecycle and streaming che
 | DeepSeek V4.1 Flash 1017 | Text + Image | 1.0M | 262K | $0.33 | $1.31 |
 | DeepSeek V4.1 Flash 1017 (Economy) | Text + Image | 1.0M | 384K | $0.20 | $0.60 |
 | DeepSeek V4.1 Flash 1214 | Text + Image | 1.0M | 262K | $0.35 | $1.40 |
-| Ergo 1.0 | Text | 1.0M | 131K | $1.10 | $3.25 |
+| Ergo 1.0 | Text | 1.0M | 131K | $1.20 | $3.60 |
 | Gemma 4 26B A4B | Text | 256K | 26K | $0.10 | $0.33 |
 | GLM 5.3 | Text | 1.0M | 128K | $1.52 | $4.79 |
 | GLM 5.3 Flash | Text + Image | 1.0M | 131K | $0.16 | $0.54 |

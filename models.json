@@ -143,9 +143,9 @@
       "text"
     ],
     "cost": {
-      "input": 1.1,
-      "output": 3.25,
-      "cacheRead": 0.035,
+      "input": 1.2,
+      "output": 3.6,
+      "cacheRead": 0.06,
       "cacheWrite": 0
     },
     "contextWindow": 1048576,
@@ -162,13 +162,13 @@
     "name": "Gemma 4 26B A4B",
     "reasoning": true,
     "thinkingLevelMap": {
-      "off": "off",
+      "off": null,
       "minimal": null,
-      "low": null,
-      "medium": null,
-      "high": null,
+      "low": "low",
+      "medium": "medium",
+      "high": "high",
       "xhigh": null,
-      "max": "max"
+      "max": null
     },
     "input": [
       "text"
@@ -183,7 +183,7 @@
     "maxTokens": 25600,
     "compat": {
       "supportsStore": false,
-      "supportsReasoningEffort": false,
+      "supportsReasoningEffort": true,
       "thinkingFormat": "deepseek",
       "maxTokensField": "max_tokens"
     }
@@ -320,13 +320,13 @@
     "name": "gpt-oss-120b",
     "reasoning": true,
     "thinkingLevelMap": {
-      "off": null,
-      "minimal": null,
+      "off": "none",
+      "minimal": "minimal",
       "low": "low",
       "medium": "medium",
       "high": "high",
-      "xhigh": null,
-      "max": null
+      "xhigh": "xhigh",
+      "max": "max"
     },
     "input": [
       "text"
